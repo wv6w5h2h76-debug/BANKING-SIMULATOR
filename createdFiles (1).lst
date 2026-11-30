@@ -1,0 +1,14 @@
+com\example\bank\BankingExpansionTest.class
+com\example\bank\AccountLimitAndKycTest.class
+com\example\bank\BrowserE2EIT.class
+com\example\bank\ui\desktop\BankingDesktopUiIT.class
+com\example\bank\BankingServiceTest$1.class
+com\example\bank\BankingServiceTest$2.class
+com\example\bank\PaymentScheduleServiceTest.class
+com\example\bank\WebBankingAppTest$FakeExchange.class
+com\example\bank\ui\desktop\BankingDesktopUiIT$CheckedCondition.class
+com\example\bank\WebBankingAppTest$HttpResult.class
+com\example\bank\AdvancedFeaturesTest.class
+com\example\bank\WebBankingAppTest.class
+com\example\bank\BankingServiceTest.class
+com\example\bank\AdvancedFeaturesTest$1.class
